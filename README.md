@@ -85,6 +85,6 @@ Operations & Dashboards
 3. Run each query one by one. Each one is numbered and labelled with the business question it answers.
 
 👤 Author
-Yashni Mudaliar
 
-[LinkedIn](www.linkedin.com/in/yashnimudaliar)
+Yashni Mudaliar
+[LinkedIn](https://www.linkedin.com/in/yashnimudaliar)
