@@ -89,4 +89,4 @@ The analysis covers **24 business questions**, starting with simple KPIs and bui
 ## 👤 Author
 Yashni Mudaliar
 
-[LinkedIn](www.linkedin.com/in/yashni-mudaliar-)
+[LinkedIn](www.linkedin.com/in/yashnimudaliar)
